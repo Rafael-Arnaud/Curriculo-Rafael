@@ -111,11 +111,11 @@ const Index = () => {
           </div>
           <div className="md:col-span-2 prose prose-slate prose-lg">
             <p className="text-xl text-slate-600 leading-relaxed italic border-l-4 border-blue-100 pl-6 py-2">
-              "Focado em resultados e movido pela curiosidade técnica. Meu objetivo é transformar desafios em soluções eficientes, unindo a base acadêmica sólida com a prática profissional."
+              "Focado em resultados e movido pela curiosidade técnica. Meu maior diferencial é a <strong>vontade constante de aprender</strong> e a facilidade em me adaptar a novos desafios e ambientes corporativos."
             </p>
             <p className="text-slate-600 leading-relaxed mt-6">
               Atualmente cursando <strong>Engenharia da Computação</strong> na UFERSA, possuo formação técnica em Informática pelo IFPB. 
-              Minha trajetória é marcada por um interesse genuíno em tecnologia, desde a manutenção física de hardware até a complexidade de algoritmos e gestão de dados.
+              Estou ativamente buscando oportunidades para aplicar minha base técnica e <strong>evoluir profissionalmente</strong> dentro de uma empresa, contribuindo com dedicação e agilidade no aprendizado.
             </p>
           </div>
         </section>
