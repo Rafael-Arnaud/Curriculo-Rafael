@@ -111,11 +111,11 @@ const Index = () => {
           </div>
           <div className="md:col-span-2 prose prose-slate prose-lg">
             <p className="text-xl text-slate-600 leading-relaxed italic border-l-4 border-blue-100 pl-6 py-2">
-              "Focado em resultados e movido pela curiosidade técnica. Meu maior diferencial é a <strong>vontade constante de aprender</strong> e a facilidade em me adaptar a novos desafios e ambientes corporativos."
+              "Focado em resultados e movido pela curiosidade técnica. Meu maior diferencial é a <strong>vontade constante de aprender</strong> e a experiência prática que venho adquirindo."
             </p>
             <p className="text-slate-600 leading-relaxed mt-6">
-              Atualmente cursando <strong>Engenharia da Computação</strong> na UFERSA, possuo formação técnica em Informática pelo IFPB. 
-              Estou ativamente buscando oportunidades para aplicar minha base técnica e <strong>evoluir profissionalmente</strong> dentro de uma empresa, contribuindo com dedicação e agilidade no aprendizado.
+              Atualmente cursando <strong>Engenharia da Computação</strong> na UFERSA e com formação técnica pelo IFPB, já atuo no mercado realizando <strong>trabalhos freelancers para empresas terceirizadas</strong>. 
+              Essa vivência me permite aplicar meus conhecimentos em situações reais enquanto busco uma oportunidade para evoluir profissionalmente e contribuir em tempo integral.
             </p>
           </div>
         </section>
