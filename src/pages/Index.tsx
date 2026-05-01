@@ -30,7 +30,7 @@ const Index = () => {
             <div className="absolute -inset-1 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-full blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200"></div>
             <div className="relative w-40 h-40 md:w-56 md:h-56 rounded-full overflow-hidden border-4 border-white shadow-xl ring-1 ring-slate-200 bg-slate-100">
               <img 
-                src="/rafael-profile.jpg" 
+                src="/rafael-new-profile.png" 
                 alt="Rafael Victor Rocha Arnaud" 
                 className="w-full h-full object-cover"
               />
