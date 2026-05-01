@@ -269,7 +269,7 @@ const Index = () => {
               <Button size="lg" className="rounded-full bg-blue-600 hover:bg-blue-700 px-10 py-7 text-lg h-auto shadow-xl shadow-blue-900/40" asChild>
                 <a href="mailto:rafael.arnaudpb@gmail.com">Mandar E-mail</a>
               </Button>
-              <Button size="lg" variant="outline" className="rounded-full border-slate-700 text-white hover:bg-white hover:text-slate-900 px-10 py-7 text-lg h-auto transition-all" asChild>
+              <Button size="lg" variant="outline" className="rounded-full border-slate-700 bg-transparent text-white hover:bg-white hover:text-slate-900 px-10 py-7 text-lg h-auto transition-all" asChild>
                 <a href="https://wa.me/5583994123577">WhatsApp</a>
               </Button>
             </div>
