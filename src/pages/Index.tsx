@@ -48,8 +48,8 @@ const Index = () => {
               </span>
             </h1>
             <p className="text-lg md:text-xl text-slate-600 mb-8 max-w-2xl leading-relaxed">
-              Acadêmico de Tecnologia da Informação apaixonado por resolver problemas através da tecnologia. 
-              Sempre em busca de aprender e aplicar novos conhecimentos em ambientes desafiadores.
+              Acadêmico de Tecnologia da Informação apaixonado por inovação. 
+              <strong> Tenho grande interesse em aprender tecnologias novas e estou totalmente aberto a colaborar em projetos desafiadores e integrar equipes em empresas que buscam crescimento.</strong>
             </p>
             <div className="flex flex-wrap justify-center md:justify-start gap-4">
               <Button className="rounded-full bg-blue-600 hover:bg-blue-700 px-6 py-6 h-auto text-base group shadow-lg shadow-blue-200 transition-all hover:scale-105" asChild>
