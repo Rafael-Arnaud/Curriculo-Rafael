@@ -111,11 +111,11 @@ const Index = () => {
           </div>
           <div className="md:col-span-2 prose prose-slate prose-lg">
             <p className="text-xl text-slate-600 leading-relaxed italic border-l-4 border-blue-100 pl-6 py-2">
-              "Focado em resultados e movido pela curiosidade técnica. Meu maior diferencial é a <strong>vontade constante de aprender</strong> e a facilidade em me adaptar a novos desafios e ambientes corporativos."
+              "Focado em resultados e movido pela curiosidade técnica. Meu maior diferencial é a <strong>vontade constante de aprender</strong> e a experiência prática que venho adquirindo."
             </p>
             <p className="text-slate-600 leading-relaxed mt-6">
-              Atualmente cursando <strong>Engenharia da Computação</strong> na UFERSA, possuo formação técnica em Informática pelo IFPB. 
-              Estou ativamente buscando oportunidades para aplicar minha base técnica e <strong>evoluir profissionalmente</strong> dentro de uma empresa, contribuindo com dedicação e agilidade no aprendizado.
+              Atualmente cursando <strong>Engenharia da Computação</strong> na UFERSA e com formação técnica pelo IFPB, já atuo no mercado realizando <strong>trabalhos freelancers para empresas terceirizadas</strong>. 
+              Essa vivência me permite aplicar meus conhecimentos em situações reais enquanto busco uma oportunidade para evoluir profissionalmente e contribuir em tempo integral.
             </p>
           </div>
         </section>
@@ -183,6 +183,24 @@ const Index = () => {
             <div className="space-y-8 border-l-2 border-slate-100 ml-4 pl-8 relative">
               <div className="relative">
                 <div className="absolute -left-[41px] top-1 w-5 h-5 bg-blue-600 rounded-full border-4 border-white shadow-sm ring-1 ring-blue-100"></div>
+                <div>
+                  <h3 className="text-xl font-bold text-slate-900">Trabalhos Freelance</h3>
+                  <p className="text-blue-600 font-medium mb-2">Empresas Terceirizadas</p>
+                  <p className="text-sm text-slate-500 mb-4 bg-slate-100 inline-block px-3 py-1 rounded-full uppercase tracking-wider font-semibold">
+                    Atualmente
+                  </p>
+                  <ul className="space-y-3 mb-8">
+                    <li className="flex items-start gap-3 text-slate-600">
+                      <ChevronRight className="w-5 h-5 text-blue-400 mt-0.5 shrink-0" />
+                      <span>Desenvolvimento de soluções sob demanda para clientes corporativos.</span>
+                    </li>
+                    <li className="flex items-start gap-3 text-slate-600">
+                      <ChevronRight className="w-5 h-5 text-blue-400 mt-0.5 shrink-0" />
+                      <span>Aplicação de lógica de programação e gestão de dados em projetos reais.</span>
+                    </li>
+                  </ul>
+                </div>
+
                 <div>
                   <h3 className="text-xl font-bold text-slate-900">Estágio Profissional</h3>
                   <p className="text-blue-600 font-medium mb-2">SOFTEC INFORMÁTICA LTDA</p>
