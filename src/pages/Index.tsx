@@ -184,6 +184,24 @@ const Index = () => {
               <div className="relative">
                 <div className="absolute -left-[41px] top-1 w-5 h-5 bg-blue-600 rounded-full border-4 border-white shadow-sm ring-1 ring-blue-100"></div>
                 <div>
+                  <h3 className="text-xl font-bold text-slate-900">Trabalhos Freelance</h3>
+                  <p className="text-blue-600 font-medium mb-2">Empresas Terceirizadas</p>
+                  <p className="text-sm text-slate-500 mb-4 bg-slate-100 inline-block px-3 py-1 rounded-full uppercase tracking-wider font-semibold">
+                    Atualmente
+                  </p>
+                  <ul className="space-y-3 mb-8">
+                    <li className="flex items-start gap-3 text-slate-600">
+                      <ChevronRight className="w-5 h-5 text-blue-400 mt-0.5 shrink-0" />
+                      <span>Desenvolvimento de soluções sob demanda para clientes corporativos.</span>
+                    </li>
+                    <li className="flex items-start gap-3 text-slate-600">
+                      <ChevronRight className="w-5 h-5 text-blue-400 mt-0.5 shrink-0" />
+                      <span>Aplicação de lógica de programação e gestão de dados em projetos reais.</span>
+                    </li>
+                  </ul>
+                </div>
+
+                <div>
                   <h3 className="text-xl font-bold text-slate-900">Estágio Profissional</h3>
                   <p className="text-blue-600 font-medium mb-2">SOFTEC INFORMÁTICA LTDA</p>
                   <p className="text-sm text-slate-500 mb-4 bg-slate-100 inline-block px-3 py-1 rounded-full uppercase tracking-wider font-semibold">
