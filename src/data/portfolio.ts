@@ -72,7 +72,7 @@ export const PROFILE = {
   statusBadge: "Disponível para estágio remoto/híbrido e projetos",
   subtitle: "Desenvolvedor Web • Automação com IA • Segurança da Informação",
   heroSummary:
-    "Graduando em BTI e Engenharia da Computação na UFERSA, com base técnica pelo IFPB. Desenvolvo aplicações web modernas, automações com IA (Gemini) e sistemas orientados a dados com foco em segurança e performance.",
+    "Graduando em BTI e Engenharia da Computação na UFERSA, com base técnica pelo IFPB. Desenvolvo aplicações web modernas, automações com IA e sistemas orientados a dados com foco em segurança e performance.",
   aboutQuote:
     "Focado em entrega técnica, clareza arquitetural e aprendizado contínuo para resolver problemas reais de negócio com software, dados e segurança.",
   aboutParagraphs: [
@@ -88,7 +88,7 @@ export const PROFILE = {
   whatsappUrl: "https://wa.me/5583994123577",
   // Preencha com as URLs reais quando desejar publicar links externos diretos:
   githubUrl: "https://github.com/Rafael-Arnaud",
-  linkedinUrl: "",
+  linkedinUrl: "https://www.linkedin.com/in/rafael-victor-arnaud/",
   cvPdfUrl: "/Rafael-Victor-Portfolio.pdf",
   heroImage: "/images/rafael-victor-hero.jpg",
   heroImageAlt: "Retrato profissional de Rafael Victor Rocha Arnaud",
@@ -120,7 +120,7 @@ export const QUICK_HIGHLIGHTS: HighlightCard[] = [
   {
     id: "projetos-reais",
     label: "Projetos Reais",
-    value: "Web, E-commerce, Dashboards e IA (Gemini)",
+    value: "Web, E-commerce, Dashboards e IA",
     iconName: "sparkles",
   },
   {
@@ -174,17 +174,17 @@ export const PROJECTS: ProjectItem[] = [
     category: "IA & Automação",
     summary:
       "Monitoramento em tempo real de anúncios (OLX e Marketplace) com filtros locais e análise automatizada via IA.",
-    stack: ["JavaScript", "Manifest V3", "API Google Gemini", "HTML/CSS"],
+    stack: ["JavaScript", "Manifest V3", "IA", "HTML/CSS"],
     placeholderIcon: "puzzle",
     placeholderTag: "Extensão Chrome • Manifest V3",
     problem:
       "Monitorar dezenas de anúncios em marketplaces manualmente consome tempo e dificulta identificar boas oportunidades antes de outros compradores.",
     architecture:
-      "Extensão desenvolvida na arquitetura Manifest V3 com scripts em JavaScript para filtragem local em tempo real e integração com a API Google Gemini para leitura semântica e ranqueamento de ofertas.",
+      "Extensão desenvolvida na arquitetura Manifest V3 com scripts em JavaScript para filtragem local em tempo real e integração com IA para leitura semântica e ranqueamento de ofertas.",
     deliverables: [
       "Monitoramento contínuo em tempo real na OLX e Marketplace",
       "Motor de filtros locais para palavras-chave, preço e localização",
-      "Avaliação automática de anúncios e detecção de alertas com API Google Gemini",
+      "Avaliação automática de anúncios e detecção de alertas com IA",
       "Interface leve e responsiva em HTML/CSS no padrão Manifest V3",
     ],
     accessLabel: "Extensão proprietária",
@@ -195,7 +195,7 @@ export const PROJECTS: ProjectItem[] = [
     category: "IA & Automação",
     summary:
       "Chat web com engenharia de prompt, guardrails de negócio e consulta a base de conhecimento própria.",
-    stack: ["Node.js", "React", "API Google Gemini", "SQL / Supabase"],
+    stack: ["Node.js", "React", "IA", "SQL / Supabase"],
     image: "/images/projetos/assistente-ia-triagem.jpg",
     imageAlt:
       "Interface do Assistente IA exibindo chat inteligente, fluxo de funcionamento e painel de triagem",
@@ -316,13 +316,13 @@ export const SKILL_GROUPS: SkillGroup[] = [
     id: "dados-ia",
     title: "Dados & Inteligência Artificial",
     description:
-      "Modelagem de dados, painéis gerenciais e soluções com LLMs aplicadas a fluxos reais.",
+      "Modelagem de dados, painéis gerenciais e soluções com IA aplicadas a fluxos reais.",
     skills: [
       "SQL",
       "Supabase",
       "Firebase",
       "Power BI",
-      "API Gemini",
+      "IA",
       "Automação",
     ],
     iconName: "brain",
@@ -378,7 +378,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     badgeLabel: "Atual",
     highlights: [
       "Desenvolvimento de aplicações web responsivas, e-commerces e landing pages de alta conversão com React, Tailwind CSS e Vercel.",
-      "Criação de automações e assistentes inteligentes utilizando API Google Gemini, Node.js, Python e bancos SQL/Firebase.",
+      "Criação de automações e assistentes inteligentes utilizando IA, Node.js, Python e bancos SQL/Firebase.",
       "Entrega de dashboards analíticos e portais seguros orientados à tomada de decisão e produtividade operacional.",
     ],
   },

@@ -95,6 +95,24 @@ describe("Portfolio Assets & Data Integrity", () => {
     expect(titles).not.toContain("Marketing Digital");
     expect(titles).not.toContain("Pacote Office");
   });
+
+  it("links GitHub and LinkedIn profiles and omits specific AI brand names", () => {
+    expect(PROFILE.githubUrl).toBe("https://github.com/Rafael-Arnaud");
+    expect(PROFILE.linkedinUrl).toBe(
+      "https://www.linkedin.com/in/rafael-victor-arnaud/"
+    );
+
+    const portfolioSource = fs.readFileSync(
+      path.join(repoRoot, "src/data/portfolio.ts"),
+      "utf-8"
+    );
+    const indexHtml = fs.readFileSync(
+      path.join(repoRoot, "index.html"),
+      "utf-8"
+    );
+    expect(portfolioSource.toLowerCase()).not.toContain("gemini");
+    expect(indexHtml.toLowerCase()).not.toContain("gemini");
+  });
 });
 
 describe("Portfolio Page Interactions", () => {
@@ -120,6 +138,17 @@ describe("Portfolio Page Interactions", () => {
     expect(pdfLinks.length).toBeGreaterThanOrEqual(1);
     expect(pdfLinks[0]).toHaveAttribute("href", "/Rafael-Victor-Portfolio.pdf");
     expect(pdfLinks[0]).toHaveAttribute("download", "Rafael-Victor-Portfolio.pdf");
+
+    const githubLinks = screen.getAllByRole("link", { name: /^GitHub$/i });
+    const linkedinLinks = screen.getAllByRole("link", { name: /^LinkedIn$/i });
+    expect(githubLinks[0]).toHaveAttribute(
+      "href",
+      "https://github.com/Rafael-Arnaud"
+    );
+    expect(linkedinLinks[0]).toHaveAttribute(
+      "href",
+      "https://www.linkedin.com/in/rafael-victor-arnaud/"
+    );
   });
 
   it("filters projects by category and opens the case-study modal", async () => {
